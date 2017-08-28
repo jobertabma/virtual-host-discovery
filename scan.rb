@@ -11,6 +11,25 @@ def get_option(key)
   selected.split('=').last
 end
 
+def write_results(hostname, response, output) 
+  begin
+    puts " Start writing final results"
+    file = File.open("#{output}", "ab+")
+    file.write("Found: #{hostname} (#{response.code})\n") 
+    response.to_hash.each do |header, values|
+      file.write("  #{header}:")
+      values.each do |value|
+        file.write("\n    #{value}\n")
+      end
+    end
+  rescue IOError => e
+    #some error occur, dir not writable etc.
+    puts e;
+  ensure
+    file.close unless file.nil?
+  end
+end 
+
 ip_address = get_option('ip')
 host = get_option('host')
 ignore_http_codes = get_option('ignore-http-codes') || '404'
@@ -18,6 +37,7 @@ ignore_content_length = get_option('ignore-content-length') || 0
 wordlist_file = get_option('wordlist') || 'wordlist'
 ssl = get_option('ssl') || 'off'
 port = get_option('port') || (ssl == 'on' ? 443 : 80)
+output = get_option('o') || 'output.txt'
 
 if ip_address.nil? || host.nil?
   puts 'Usage: ruby scan.rb --ip=<ip-address> --host=<host>'
@@ -30,6 +50,7 @@ if ip_address.nil? || host.nil?
   puts '    --ignore-content-length=<value>'
   puts '    --wordlist=<file location>'
   puts '    --ssl=<on|off>'
+  puts '    --o=<output - default current directory, output.txt>'
   exit
 end
 
@@ -50,12 +71,8 @@ IO.read(wordlist_file).split("\n").each do |virtual_host|
     next if ignore_http_codes.include?(response.code.to_i)
     next if ignore_content_length > 0 && ignore_content_length == response['content-length'].to_i
 
-    puts "Found: #{hostname} (#{response.code})"
-    response.to_hash.each do |header, values|
-      puts "  #{header}:"
-      values.each do |value|
-        puts "    #{value}"
-      end
-    end
+    write_results(hostname, response, output)
+
+    
   end
 end

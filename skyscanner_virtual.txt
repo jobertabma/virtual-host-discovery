@@ -1,0 +1,514 @@
+Found: www.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:53 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:53 GMT
+  connection:
+    close
+Found: dev.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:53 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:53 GMT
+  connection:
+    close
+Found: local (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: localhost (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: status.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: status (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: staging.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: staging (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: development (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:54 GMT
+  connection:
+    close
+Found: development.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:55 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:55 GMT
+  connection:
+    close
+Found: uat (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: uat.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: www.skyscanner.net (503)
+  server:
+    Apache
+  etag:
+    "ee451a88d903461bda1c2c8d904b2a0a:1498226108"
+  accept-ranges:
+    bytes
+  content-length:
+    49614
+  content-type:
+    text/html
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    keep-alive
+  set-cookie:
+    X-Mapping-rrsqbjcb=0
+  retry-after:
+    120
+Found: beta (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: beta.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: secure (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: secure.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: mobile (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: mobile.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: 127.0.0.1 (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: m.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: m (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: admin (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:56 GMT
+  connection:
+    close
+Found: admin.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: old (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: old.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v1.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v1 (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v2.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v2 (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v3.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: v3 (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: alpha (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
+Found: alpha.www.skyscanner.net (400)
+  server:
+    AkamaiGHost
+  mime-version:
+    1.0
+  content-type:
+    text/html
+  content-length:
+    208
+  expires:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  date:
+    Mon, 28 Aug 2017 17:57:58 GMT
+  connection:
+    close
