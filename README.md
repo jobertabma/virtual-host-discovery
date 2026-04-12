@@ -16,6 +16,7 @@ Here's a list of all available options:
  - **--wordlist**: specify an alternative location for the wordlist.
  - **--ssl**: `on` or `off` depending on whether you want to connect with SSL.
  - **--output**: optionally specify an alternative file to write the output to. Defaults to `output.txt` in the current directory.
+ - **-t, --threads**: number of concurrent threads to use for scanning. Defaults to `10`. Increase for faster scanning (e.g., `-t=100`) but be mindful of server load and rate limits.
 
 ## Wordlist
 There's a default, small, wordlist in this repository. To use your own wordlist, use the **--wordlist** option. **%s** will be replaced with the given **--host** header in every line of the wordlist file.
